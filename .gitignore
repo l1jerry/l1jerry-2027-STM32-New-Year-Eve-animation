@@ -1,0 +1,60 @@
+# ============================================================
+#  Keil MDK / STM32 工程忽略规则
+#  注意：.gitignore 只对"尚未纳入版本控制"的文件生效
+# ============================================================
+
+# ---------- Keil 编译输出目录（整目录忽略）----------
+Objects/
+Listings/
+DebugConfig/
+Output/
+RTE/
+
+# ---------- 编译中间文件 ----------
+*.o
+*.d
+*.crf
+*.dep
+*.lnp
+*.sct
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.iex
+*.sbr
+*.tra
+*.plg
+*.build_log.htm
+*.htm
+*.tmp
+*.__i
+*._ia
+
+# ---------- Keil 用户界面布局（每台机器不同）----------
+*.uvguix.*
+*.uvoptx.bak
+*.uvprojx.bak
+
+# ---------- 调试器日志 ----------
+JLinkLog.txt
+JLinkSettings.ini
+*.scvd
+EventRecorderStub.scvd
+
+# ---------- 系统垃圾文件 ----------
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log
+*.bak
+*.orig
+*.rej
+
+# ---------- 编辑器 / IDE ----------
+.idea/
+.vscode/
+*.swp
+*~
